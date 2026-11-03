@@ -1,117 +1,76 @@
-**Start here**
+**[Home](Home)**
 
-- [Home](Home)
-- [Concept](Concept)
-- [Creator and inspiration](Creator-and-inspiration)
+**Get started**
 
-**How it works**
+- [Getting started](Getting-Started)
+- [FAQ](FAQ)
 
-- [Build plan and architecture](Build-plan-and-architecture)
-- [The Kiro Power](The-Kiro-Power)
-- [Power skill first-timer-guide](Power-skill-first-timer-guide)
-- [Power skill references](Power-skill-references)
-- [Power skill install-hooks](Power-skill-install-hooks)
-- [Power skill plan-my-week](Power-skill-plan-my-week)
-- [MCP server package](MCP-server-package)
-- [Pass service](Pass-service)
-- [Infrastructure](Infrastructure)
-- [Showcase site](Showcase-site)
-- [Artwork](Artwork)
+**User guide**
+
+- [Plan](User-Guide-Plan)
+- [Board](User-Guide-Board)
+- [Fly](User-Guide-Fly)
+- [Guardrail rules](Guardrail-Rules)
+- [Read-only by default](Read-Only-By-Default)
+- [Privacy](Privacy)
+
+**Architecture**
+
+- [Overview](Architecture-Overview)
+- [Kiro Power](Kiro-Power)
+- [MCP server](MCP-Server)
+- [Pass service](Pass-Service)
+- [Showcase site](Showcase-Site)
+- [Flows](Flows)
+- [AWS architecture](AWS-Architecture)
+- [Security](Security)
+- [Data and privacy](Data-and-Privacy)
+- [Quality](Quality)
+
+**Key decisions**
+
+- [Index](Key-Decisions)
+- [Product and scope](Decisions-Product-and-Scope)
+- [Architecture](Decisions-Architecture)
+- [Infrastructure](Decisions-Infrastructure)
+- [Passes and wallets](Decisions-Passes-and-Wallets)
+- [Security and privacy](Decisions-Security-and-Privacy)
+- [Delivery and tooling](Decisions-Delivery-and-Tooling)
+
+**Developer guide**
+
+- [Repository layout](Repository-Layout)
+- [Build and test](Build-and-Test)
+- [Contracts](Contracts)
+- [Quality gate](Quality-Gate)
+- [Contributing](Contributing)
+
+**Operations**
+
+- [Overview](Operations)
+- [Release](Release)
+- [Alarms](Alarms)
+- [Kill switch](Kill-Switch)
+- [Rollback](Rollback)
+- [Secrets](Secrets)
+- [Teardown](Teardown)
 
 **How it was built**
 
-- [Kiro spec prompts](Kiro-spec-prompts)
-- [Steering product](Steering-product)
-- [Steering structure](Steering-structure)
-- [Steering tech](Steering-tech)
-- [Steering workflow](Steering-workflow)
-- [Spike results](Spike-results)
-- [Hackathon rules and compliance](Hackathon-rules-and-compliance)
-- [Demo script](Demo-script)
+- [The build story](How-It-Was-Built)
+- [Kiro specs](Kiro-Specs)
+- [Steering and hooks](Steering-and-Hooks)
 
-**Kiro specs**
+**Reference**
 
-- [Spec boarding-passes design](Spec-boarding-passes-design)
-- [Spec boarding-passes requirements](Spec-boarding-passes-requirements)
-- [Spec boarding-passes tasks](Spec-boarding-passes-tasks)
-- [Spec compass-power design](Spec-compass-power-design)
-- [Spec compass-power requirements](Spec-compass-power-requirements)
-- [Spec compass-power tasks](Spec-compass-power-tasks)
-- [Spec events-client design](Spec-events-client-design)
-- [Spec events-client requirements](Spec-events-client-requirements)
-- [Spec events-client tasks](Spec-events-client-tasks)
-- [Spec foundation-contracts design](Spec-foundation-contracts-design)
-- [Spec foundation-contracts requirements](Spec-foundation-contracts-requirements)
-- [Spec foundation-contracts tasks](Spec-foundation-contracts-tasks)
-- [Spec infra design](Spec-infra-design)
-- [Spec infra requirements](Spec-infra-requirements)
-- [Spec infra tasks](Spec-infra-tasks)
-- [Spec itinerary-rules design](Spec-itinerary-rules-design)
-- [Spec itinerary-rules requirements](Spec-itinerary-rules-requirements)
-- [Spec itinerary-rules tasks](Spec-itinerary-rules-tasks)
-- [Spec pass-service design](Spec-pass-service-design)
-- [Spec pass-service requirements](Spec-pass-service-requirements)
-- [Spec pass-service tasks](Spec-pass-service-tasks)
-- [Spec showcase-site design](Spec-showcase-site-design)
-- [Spec showcase-site requirements](Spec-showcase-site-requirements)
-- [Spec showcase-site tasks](Spec-showcase-site-tasks)
+- [MCP tools](MCP-Tools)
+- [Pass API](Pass-API)
+- [Events API coverage](Events-API-Coverage)
+- [Glossary](Glossary)
 
-**Decisions**
+**Links**
 
-- [Decisions](Decisions)
-- [ADR-001-terraform-state-in-hcp-terraform](ADR-001-terraform-state-in-hcp-terraform)
-- [ADR-002-branching-model](ADR-002-branching-model)
-- [ADR-003-submission-target-1-november](ADR-003-submission-target-1-november)
-- [ADR-004-architect-interview-answers](ADR-004-architect-interview-answers)
-- [ADR-005-device-strategy](ADR-005-device-strategy)
-- [ADR-006-toolchain](ADR-006-toolchain)
-- [ADR-007-monorepo-layout-and-file-ownership](ADR-007-monorepo-layout-and-file-ownership)
-- [ADR-008-contract-first-openapi](ADR-008-contract-first-openapi)
-- [ADR-009-attendee-only-compass-api](ADR-009-attendee-only-compass-api)
-- [ADR-010-pass-lifecycle](ADR-010-pass-lifecycle)
-- [ADR-011-cloud-hand-off](ADR-011-cloud-hand-off)
-- [ADR-012-server-side-personal-data](ADR-012-server-side-personal-data)
-- [ADR-013-edge-cloudfront-waf-and-api-gateway-rest](ADR-013-edge-cloudfront-waf-and-api-gateway-rest)
-- [ADR-014-terraform-in-hcp-with-dynamic-credentials](ADR-014-terraform-in-hcp-with-dynamic-credentials)
-- [ADR-015-retained-resources](ADR-015-retained-resources)
-- [ADR-016-synthetic-catalog](ADR-016-synthetic-catalog)
-- [ADR-017-remote-awsevents-server-read-only](ADR-017-remote-awsevents-server-read-only)
-- [ADR-018-ci-pipeline](ADR-018-ci-pipeline)
-- [ADR-019-google-wallet-key-in-secrets-manager](ADR-019-google-wallet-key-in-secrets-manager)
-- [ADR-020-dev-environment-before-prod](ADR-020-dev-environment-before-prod)
-- [ADR-021-cloudfront-flat-rate-free-plan](ADR-021-cloudfront-flat-rate-free-plan)
-- [ADR-022-pass-content-retention](ADR-022-pass-content-retention)
-- [ADR-023-events-api-openapi-source](ADR-023-events-api-openapi-source)
-- [ADR-024-kiro-hook-input-and-blocking](ADR-024-kiro-hook-input-and-blocking)
-- [ADR-025-early-contract-lock](ADR-025-early-contract-lock)
-- [ADR-026-audit-allowlist](ADR-026-audit-allowlist)
-- [ADR-027-accepted-residual-risks](ADR-027-accepted-residual-risks)
-- [ADR-028-site-component-coverage](ADR-028-site-component-coverage)
-- [ADR-029-builders-after-kiro-credits](ADR-029-builders-after-kiro-credits)
-- [ADR-030-api-key-at-api-gateway](ADR-030-api-key-at-api-gateway)
-- [ADR-031-custom-domain](ADR-031-custom-domain)
-- [ADR-032-mcp-sdk-v1](ADR-032-mcp-sdk-v1)
-- [ADR-033-github-app](ADR-033-github-app)
-- [ADR-034-pass-confirmation](ADR-034-pass-confirmation)
-- [ADR-035-github-token-handling](ADR-035-github-token-handling)
-- [ADR-036-board-buttons-top-or-per-session](ADR-036-board-buttons-top-or-per-session)
-- [ADR-037-walk-from-here](ADR-037-walk-from-here)
-
-**Running it**
-
-- [Runbook alarms](Runbook-alarms)
-- [Runbook first-deploy-notes](Runbook-first-deploy-notes)
-- [Runbook google-class](Runbook-google-class)
-- [Runbook google-wallet-setup](Runbook-google-wallet-setup)
-- [Runbook kill-switch](Runbook-kill-switch)
-- [Runbook npm-release](Runbook-npm-release)
-- [Runbook release](Runbook-release)
-- [Runbook rollback](Runbook-rollback)
-- [Runbook secrets](Runbook-secrets)
-- [Runbook teardown](Runbook-teardown)
-- [Security policy](Security-policy)
-- [Contributing](Contributing)
-
-**Build history**
-
-- [Project board](https://github.com/henniefrancis/aws-re_invent-compass/projects)
+- [Repository](https://github.com/henniefrancis/aws-re_invent-compass)
+- [Project board](https://github.com/users/henniefrancis/projects/3)
+- [Showcase site](https://reinvent-compass.vegas)
+- [Disclaimer](Disclaimer)
